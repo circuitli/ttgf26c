@@ -1,1 +1,1 @@
-deps/ihp-sg13cmos5l/Makefile
+pdk/Makefile
