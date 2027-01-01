@@ -1,0 +1,3 @@
+[submodule "deps/gf180mcu"]
+	path = deps/gf180mcu
+	url = https://github.com/circuitli/gf180mcu
