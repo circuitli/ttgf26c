@@ -9,4 +9,4 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-This project consists of ttihp27a infrastructure files
+This project consists of ttgf26c infrastructure files

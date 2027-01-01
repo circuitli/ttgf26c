@@ -1,9 +1,9 @@
 
 ## 1. Overview
-This project contains ttihp27a infrastructure files
+This project contains ttgf26c infrastructure files
 
 ## 2. How It Works
 Use this as a submodule and link the needed files.
 
 ## 3. Hardware Framework Specification
-The physical layout aligns with the Tiny Tapeout hardware tile format using the 130nm CMOS foundry platform.
+The physical layout aligns with the Tiny Tapeout hardware tile format using the 180nm MCU foundry platform.
